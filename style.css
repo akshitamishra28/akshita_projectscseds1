@@ -1,0 +1,113 @@
+body {
+    background-color: #FFF1F5;
+    color: #2C2C2C;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+}
+
+h2 {
+    font-size: 40px;
+    background-color: #E75480;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 15px;
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    background-color: #E75480;
+    padding: 12px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #C9A227;
+}
+.products {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    grid-template-rows: repeat(4, 1fr);  
+    gap: 40px;
+}
+.heading{
+    text-align: center;
+    text-decoration: underline;
+
+}
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #E75480;
+    color: #fff;
+    margin-top: 20px;
+}
+@media (max-width: 768px) {
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .products {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+}
+.product img {
+    width: 400px;
+    height: 500px;
+    object-fit: cover;
+
+    border: 3px solid black;  
+    border-radius: 10px;      
+
+    box-shadow: 0 4px 10px #2C2C2C;
+}
+
+.product-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.product-buttons button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+/* Add to Cart button style */
+.add-to-cart {
+    background-color: #E75480;
+    color: #fff;
+}
+
+.add-to-cart:hover {
+    background-color: #C64570;
+}
+
+/* Buy Now button style */
+.buy-now {
+    background-color: #C9A227;
+    color: #fff;
+}
+
+.buy-now:hover {
+    background-color: #B59B1F;
+}
+
+
